@@ -16,7 +16,7 @@ And many more open source packages for your use.
 
 ## For support, reach out to us at ✨ info@neekware.com ✨
 
-- [Neekware Inc.](https://neekware.com)
+- [Neekware Inc.](https://neekware.com) — creator of [Dojo Workspace](https://heydojo.ai), your AI workspace for building, learning, and getting things done.
 
 
 <!-- 
