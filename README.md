@@ -6,4 +6,4 @@ We build [Dojo Workspace](https://heydojo.ai), your AI workspace for building, l
 
 Download at: [HeyDojo.ai](https://heydojo.ai)
 
-🇨🇦 Canada · 🇺🇸 United States
+🇨🇦 Canada · 🇺🇸 United States · 🌐 International
