@@ -1,7 +1,7 @@
-# Hi there
+# Val Neekman
 
-I am Val Neekman, founder of [Neekware Inc.](https://neekware.com). I build fast, AI enabled apps across desktop, web and mobile, with a focus on clean UX and uncompromising quality of experience.
+Founder of [Neekware Inc.](https://neekware.com).
 
-Neekware builds applications and SaaS, and does AI consultancy.
+I build fast, AI-enabled apps for desktop, web, and mobile. Applications and SaaS, and AI consultancy. Clean UX. Uncompromising quality of experience.
 
 🇨🇦 Canada · 🇺🇸 United States · 🌐 International
