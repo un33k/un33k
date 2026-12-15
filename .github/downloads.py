@@ -21,25 +21,20 @@ today = datetime.now(timezone.utc).date()
 rounded_total = (sum(counts.values()) + 500) // 1000 * 1000
 rows = [f'**Approximately {rounded_total:,} PyPI downloads** across three packages in the last 30 days · checked {today:%B} {today.day}, {today.year}', '']
 for name, count in counts.items():
-    rows.append(f'- [{name}](https://github.com/un33k/{name}) · [{count:,} downloads](https://pypistats.org/packages/{name})')
+    rows.append(f'- [{name}](https://github.com/un33k/{name}) · {count:,} downloads')
 block = '\n'.join(rows)
-from urllib.parse import quote
 
-links = []
-totals = []
-for name in packages:
-    with urlopen(f'https://deps.dev/_/s/pypi/p/{name}', timeout=20) as response:
-        release = json.load(response)['version']
-    version = quote(release['version'], safe='')
-    total = release['dependentCount']
-    if not version or type(total) is not int or total <= 0:
-        raise ValueError(f'Invalid deps.dev data for {name}')
-    totals.append(total)
-    links.append(f'[{name}: {total:,}](https://deps.dev/pypi/{name}/{version}/dependents)')
+import re
+from html import unescape
 
-# A project can depend on multiple packages. The largest set is a lower bound.
-heading = f'### Notable users · At least {max(totals):,} dependent PyPI projects'
-users = heading + '\n\nDirect and indirect dependents of the latest versions, per deps.dev. Counts overlap.\n\n' + ' · '.join(links)
+url = 'https://github.com/un33k/python-slugify/network/dependents'
+with urlopen(url, timeout=20) as response:
+    page = unescape(re.sub(r'<[^>]+>', ' ', response.read().decode('utf-8')))
+match = re.search(r'([0-9][0-9,]*)\s+Repositories\s+[0-9,]+\s+Packages\b', page)
+if not match:
+    raise ValueError('Missing GitHub repository count; preserving previous snapshot')
+repositories = int(match[1].replace(',', ''))
+users = f'**[{(repositories + 500) // 1000}K GitHub repositories depend on python-slugify]({url})**'
 left, tail = after.split('<!-- users:start -->')
 _, right = tail.split('<!-- users:end -->')
 updated = f'{before}<!-- downloads:start -->\n{block}\n<!-- downloads:end -->{left}<!-- users:start -->\n{users}\n<!-- users:end -->{right}'
