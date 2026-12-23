@@ -2,7 +2,7 @@
 
 Principal at [Neekware Inc.](https://neekware.com).
 
-Neekware build fast, AI-enabled apps for desktop, web, and mobile. Applications and SaaS, and AI consultancy. Clean UX. Uncompromising quality of experience.
+Neekware builds fast, AI-enabled apps for desktop, web, and mobile. Applications and SaaS, and AI consultancy. Clean UX. Uncompromising quality of experience.
 
 🇨🇦 Canada · 🇺🇸 United States · 🌐 International
 
