@@ -9,11 +9,11 @@ Neekware builds fast, AI-enabled apps for desktop, web, and mobile. Applications
 ## Open source
 
 <!-- downloads:start -->
-**Approximately 98,051,000 PyPI downloads** across three packages in the last 30 days · checked December 21, 2026
+**Approximately 95,015,000 PyPI downloads** across three packages in the last 30 days · checked December 28, 2026
 
-- [python-slugify](https://github.com/un33k/python-slugify) · 81,962,110 downloads
-- [django-ipware](https://github.com/un33k/django-ipware) · 8,173,471 downloads
-- [python-ipware](https://github.com/un33k/python-ipware) · 7,915,907 downloads
+- [python-slugify](https://github.com/un33k/python-slugify) · 79,972,808 downloads
+- [django-ipware](https://github.com/un33k/django-ipware) · 7,664,080 downloads
+- [python-ipware](https://github.com/un33k/python-ipware) · 7,378,291 downloads
 <!-- downloads:end -->
 
 Downloads count package fetches, not unique users. One installation can include both django-ipware and python-ipware.
